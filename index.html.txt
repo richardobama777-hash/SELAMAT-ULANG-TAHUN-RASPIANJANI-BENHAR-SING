@@ -1,0 +1,91 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎂</title>
+    <style>
+        /* Gaya Tampilan */
+        body {
+            background: #ffe3e8; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+            font-family: 'Segoe UI', sans-serif; 
+            text-align: center;
+        }
+        .card {
+            background: white; 
+            padding: 40px; 
+            border-radius: 25px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            width: 85%; 
+            max-width: 400px;
+        }
+        h1 { color: #ff4d6d; margin-bottom: 10px; font-size: 24px; }
+        p { color: #555; line-height: 1.5; }
+        .heart { 
+            font-size: 50px; 
+            animation: beat 0.8s infinite; 
+            margin: 20px 0; 
+            cursor: pointer;
+        }
+        /* Animasi Detak Jantung */
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        button {
+            background: #ff4d6d; 
+            color: white; 
+            border: none; 
+            padding: 12px 25px; 
+            border-radius: 50px; 
+            cursor: pointer; 
+            font-size: 16px; 
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        button:hover { background: #ff758f; transform: translateY(-3px); }
+        #surprise { 
+            display: none; 
+            margin-top: 25px; 
+            padding-top: 20px;
+            border-top: 1px dashed #ff8fa3;
+            animation: fadeIn 1s;
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>HBD Untukmu! 🎂</h1>
+        <p>Ada pesan kecil buat kamu di hari spesial ini...</p>
+        
+        <div class="heart">❤️</div>
+        
+        <button onclick="showWish()">Buka Kejutan</button>
+
+        <div id="surprise">
+            <p style="font-style: italic; color: #ff4d6d; font-weight: bold;">
+                "Semoga harimu seindah senyummu. Terima kasih sudah hadir dan menjadi bagian dari ceritaku!"
+            </p>
+            <p>✨ 🎉 ✨</p>
+        </div>
+    </div>
+
+    <script>
+        function showWish() {
+            // Memunculkan teks rahasia
+            document.getElementById('surprise').style.display = 'block';
+            // Memunculkan pesan pop-up
+            alert('Ciyee yang ulang tahun! 🎉 Selamat ya!');
+        }
+    </script>
+</body>
+</html>
